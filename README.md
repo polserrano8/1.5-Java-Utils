@@ -1,7 +1,5 @@
 # 1.5-Java-Utils
 
-S2.01 - DataStructures-MySQL
-
 ---
   
 # 🎯 Objectives
@@ -87,8 +85,19 @@ Use the AES algorithm in ECB or CBC mode of operation with PKCS5Padding padding 
 1. Clone the repository:
 https://github.com/polserrano8/1.5-Java-Utils
 2. Open the project with IntelliJ IDEA.
-3. Run the class `exerciseResolution.Main.java` from each exercise folder.
+3. Each exercise can be compiled and executed from the command line using javac and java:
+	Compile the code:
+	javac -d bin src\s1_5_JavaUtils_Niv1_Ex1\main\java\exerciseResolution\Model\*.java
 
+	Depending on the exercise, the number should be modified in the path (Exercise_2, 	Exercise_3, etc.).
+
+	Execute Main.java adding the desired directory:
+	java -cp bin exerciseResolution.Main "src\s1_5_JavaUtils_Niv1_Ex1\main\java\exerciseResolution"
+
+	In the same way as for the compilation, the number should be modified in the path to 	be able to execute the program from the terminal (Exercise_2, Exercise_3, etc.).
+
+	Follow the console prompts to test each feature
+	Ensure appropriate read/write permissions for file paths used.
 ---
 
 ## 🔗 Contributions
